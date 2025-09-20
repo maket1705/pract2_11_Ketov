@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Практическая работа 2 (11 одномерные массивы)", "Практическая работа 2 (11 одномерные массивы).vcxproj", "{27EDFB5F-86BE-4A74-9117-82C26F413372}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Практическая работа 2 (11 задание многомерные массивы)", "..\Практическая работа 2 (11 задание многомерные массивы)\Практическая работа 2 (11 задание многомерные массивы).vcxproj", "{517B3324-373E-42C4-BBC1-4E4D54177096}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Практическая работа 2 (11 структуры)", "..\Практическая работа 2 (11 структуры)\Практическая работа 2 (11 структуры).vcxproj", "{FDDFB0A6-094F-4DE1-AE60-8CAD3BFD6DAA}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Практическая работа 2 (11 классы)", "..\Практическая работа 2 (11 классы)\Практическая работа 2 (11 классы).vcxproj", "{4912D61D-48CD-4144-B38B-D8E0F2109C8F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27EDFB5F-86BE-4A74-9117-82C26F413372}.Debug|x64.ActiveCfg = Debug|x64
+		{27EDFB5F-86BE-4A74-9117-82C26F413372}.Debug|x64.Build.0 = Debug|x64
+		{27EDFB5F-86BE-4A74-9117-82C26F413372}.Debug|x86.ActiveCfg = Debug|Win32
+		{27EDFB5F-86BE-4A74-9117-82C26F413372}.Debug|x86.Build.0 = Debug|Win32
+		{27EDFB5F-86BE-4A74-9117-82C26F413372}.Release|x64.ActiveCfg = Release|x64
+		{27EDFB5F-86BE-4A74-9117-82C26F413372}.Release|x64.Build.0 = Release|x64
+		{27EDFB5F-86BE-4A74-9117-82C26F413372}.Release|x86.ActiveCfg = Release|Win32
+		{27EDFB5F-86BE-4A74-9117-82C26F413372}.Release|x86.Build.0 = Release|Win32
+		{517B3324-373E-42C4-BBC1-4E4D54177096}.Debug|x64.ActiveCfg = Debug|x64
+		{517B3324-373E-42C4-BBC1-4E4D54177096}.Debug|x64.Build.0 = Debug|x64
+		{517B3324-373E-42C4-BBC1-4E4D54177096}.Debug|x86.ActiveCfg = Debug|Win32
+		{517B3324-373E-42C4-BBC1-4E4D54177096}.Debug|x86.Build.0 = Debug|Win32
+		{517B3324-373E-42C4-BBC1-4E4D54177096}.Release|x64.ActiveCfg = Release|x64
+		{517B3324-373E-42C4-BBC1-4E4D54177096}.Release|x64.Build.0 = Release|x64
+		{517B3324-373E-42C4-BBC1-4E4D54177096}.Release|x86.ActiveCfg = Release|Win32
+		{517B3324-373E-42C4-BBC1-4E4D54177096}.Release|x86.Build.0 = Release|Win32
+		{FDDFB0A6-094F-4DE1-AE60-8CAD3BFD6DAA}.Debug|x64.ActiveCfg = Debug|x64
+		{FDDFB0A6-094F-4DE1-AE60-8CAD3BFD6DAA}.Debug|x64.Build.0 = Debug|x64
+		{FDDFB0A6-094F-4DE1-AE60-8CAD3BFD6DAA}.Debug|x86.ActiveCfg = Debug|Win32
+		{FDDFB0A6-094F-4DE1-AE60-8CAD3BFD6DAA}.Debug|x86.Build.0 = Debug|Win32
+		{FDDFB0A6-094F-4DE1-AE60-8CAD3BFD6DAA}.Release|x64.ActiveCfg = Release|x64
+		{FDDFB0A6-094F-4DE1-AE60-8CAD3BFD6DAA}.Release|x64.Build.0 = Release|x64
+		{FDDFB0A6-094F-4DE1-AE60-8CAD3BFD6DAA}.Release|x86.ActiveCfg = Release|Win32
+		{FDDFB0A6-094F-4DE1-AE60-8CAD3BFD6DAA}.Release|x86.Build.0 = Release|Win32
+		{4912D61D-48CD-4144-B38B-D8E0F2109C8F}.Debug|x64.ActiveCfg = Debug|x64
+		{4912D61D-48CD-4144-B38B-D8E0F2109C8F}.Debug|x64.Build.0 = Debug|x64
+		{4912D61D-48CD-4144-B38B-D8E0F2109C8F}.Debug|x86.ActiveCfg = Debug|Win32
+		{4912D61D-48CD-4144-B38B-D8E0F2109C8F}.Debug|x86.Build.0 = Debug|Win32
+		{4912D61D-48CD-4144-B38B-D8E0F2109C8F}.Release|x64.ActiveCfg = Release|x64
+		{4912D61D-48CD-4144-B38B-D8E0F2109C8F}.Release|x64.Build.0 = Release|x64
+		{4912D61D-48CD-4144-B38B-D8E0F2109C8F}.Release|x86.ActiveCfg = Release|Win32
+		{4912D61D-48CD-4144-B38B-D8E0F2109C8F}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E81F9974-0D15-41E3-A354-B35A7B0F911D}
+	EndGlobalSection
+EndGlobal
